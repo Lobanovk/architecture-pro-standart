@@ -1,0 +1,55 @@
+@startuml
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Component.puml
+
+title Банк «Стандарт» — C4 Component | Credit API Application
+
+LAYOUT_LANDSCAPE()
+
+System_Ext(website, "Сайт", "PHP / React.js")
+Container_Ext(creditWeb, "Credit Web Application", "Java / Spring Boot / React.js / TypeScript", "Кредитный интерфейс интернет-банка")
+Container(conveyorApp, "Credit Conveyor Application", "Java / Camunda BPM", "Управляет кредитными процессами и бизнес-логикой")
+ContainerDb(creditDb, "Credit Conveyor Database", "Oracle", "Кредитные данные и логически выделенная область данных OTP")
+System(smsGateway, "СМС-шлюз", "Существующий механизм отправки СМС")
+
+
+Container_Boundary(creditApi, "Credit API Application") {
+    Component(productsController, "Credit Products Controller", "Spring MVC", "Предоставляет API кредитных продуктов и актуальных условий")
+    Component(offersController, "Pre-approved Offers Controller", "Spring MVC", "Предоставляет предодобренные предложения авторизованным клиентам")
+    Component(applicationsController, "Credit Applications Controller", "Spring MVC", "Принимает кредитные заявки и предоставляет информацию об их статусах")
+    Component(otpController, "OTP Controller", "Spring MVC", "Обрабатывает запросы на отправку и проверку одноразового кода")
+    Component(accessControl, "Access Control", "Spring Security", "Проверяет полномочия систем, контекст клиента и принадлежность данных")
+    Component(otpService, "OTP Service", "Java / Spring", "Генерирует и проверяет одноразовые коды, контролирует срок действия и количество попыток")
+    Component(otpRepository, "OTP Repository", "JDBC", "Хранит данные OTP и результаты подтверждения операций")
+    Component(smsAdapter, "SMS Adapter", "Java", "Организует отправку одноразовых кодов")
+    Component(conveyorAdapter, "Credit Conveyor Adapter", "REST Client", "Предоставляет интерфейс взаимодействия с кредитным конвейером")
+}
+
+
+Rel(website, productsController, "Получает кредитные продукты", "REST / HTTPS")
+Rel(website, applicationsController, "Передаёт заявки и получает предварительное решение", "REST / HTTPS")
+Rel(creditWeb, productsController, "Получает кредитные продукты", "REST / HTTPS")
+Rel(creditWeb, offersController, "Получает предодобренные предложения", "REST / HTTPS")
+Rel(creditWeb, applicationsController, "Создаёт заявки и получает статусы", "REST / HTTPS")
+Rel(creditWeb, otpController, "Инициирует отправку и проверку OTP", "REST / HTTPS")
+
+
+Rel(productsController, accessControl, "Проверяет права доступа")
+Rel(offersController, accessControl, "Проверяет личность клиента")
+Rel(applicationsController, accessControl, "Проверяет полномочия и принадлежность заявки")
+Rel(otpController, accessControl, "Проверяет принадлежность подтверждаемой операции")
+
+
+Rel(productsController, conveyorAdapter, "Запрашивает актуальные условия")
+Rel(offersController, conveyorAdapter, "Запрашивает персональные предложения")
+Rel(applicationsController, conveyorAdapter, "Передаёт заявки и запрашивает результаты")
+Rel(conveyorAdapter, conveyorApp, "Работает с кредитными продуктами, заявками, предложениями и подтверждениями", "Внутренний REST / HTTPS")
+
+
+Rel(otpController, otpService, "Инициирует генерацию и проверку кода")
+Rel(otpService, conveyorAdapter, "Проверяет данные операции и передаёт результат подтверждения")
+Rel(otpService, otpRepository, "Сохраняет защищённые данные OTP и результаты проверки")
+Rel(otpRepository, creditDb, "Работает с выделенной областью данных OTP", "JDBC")
+Rel(otpService, smsAdapter, "Инициирует отправку кода")
+Rel(smsAdapter, smsGateway, "Передаёт одноразовый код", "Существующий API")
+
+@enduml
