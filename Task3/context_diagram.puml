@@ -1,0 +1,33 @@
+@startuml
+title Банк «Стандарт» — C4 Context | Депозитный MVP (To-Be)
+
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Context.puml
+
+LAYOUT_LANDSCAPE()
+
+Person(new_client, "Новый клиент", "Новый клиент, о котором нет информации в банке")
+Person(client, "Клиент", "Клиент у которого есть счета в банке")
+Person(frontoffice_manager, "Сотрудник фронт-офиса", "Менеджер, который работает в отделение банка")
+Person(call_centr_manager, "Сотрудник кол-центра", "Сотрудник колл-центра. Отвечает за общение с клиентом по телефону")
+Person(backoffice_deposite_manager, "Сотрудник депозитного бэк-офиса", "Менеджеры, которые специализируются на депозитных продуктах")
+Person(backoffice_credite_manager, "Сотрудник кредитного бэк-офиса", "Менеджеры, которые специализируются на кредитных продуктах")
+
+System(DepositSystem, "Deposit System", "Управление ставками, заявками и подтверждением операций")
+System(DepositSystem, "Deposit System", "Управление ставками, заявками и подтверждением операций")
+System(DepositSystem, "Deposit System", "Управление ставками, заявками и подтверждением операций")
+System(DepositSystem, "Deposit System", "Управление ставками, заявками и подтверждением операций")
+System(DepositSystem, "Deposit System", "Управление ставками, заявками и подтверждением операций")
+System(DepositSystem, "Deposit System", "Управление ставками, заявками и подтверждением операций")
+System(DepositSystem, "Deposit System", "Управление ставками, заявками и подтверждением операций")
+System(DepositSystem, "Deposit System", "Управление ставками, заявками и подтверждением операций")
+System(DepositSystem, "Deposit System", "Управление ставками, заявками и подтверждением операций")
+
+
+System_Ext(devices, "Умные устройства партнеров", "Датчики, реле, освещение, ворота, камеры. Подключаются по стандартным протоколам")
+
+Rel(user, WarmHouse, "Подключает устройства, управляет ими, настраивает сценарии, смотрит телеметрию")
+Rel(admin, WarmHouse, "Запрашивает статистику, управляет пользователями и ролями")
+
+Rel(devices, WarmHouse, "Отправляют телеметрию и состояние, получают команды")
+
+@enduml

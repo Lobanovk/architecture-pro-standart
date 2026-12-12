@@ -1,0 +1,88 @@
+@startuml
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Container.puml
+
+title Банк «Стандарт» — C4 Container | Депозитный MVP (To-Be)
+
+LAYOUT_LANDSCAPE()
+
+Person(newCustomer, "Новый клиент")
+Person(customer, "Существующий клиент")
+
+System_Ext(telecom, "Телеком-оператор", "Доставка СМС клиентам")
+
+Enterprise_Boundary(bank, "Банк «Стандарт» — логическая область MVP") {
+    Person(frontOffice, "Сотрудник фронт-офиса")
+    Person(depositManager, "Депозитный бэк-офис")
+    Person(creditManager, "Кредитный бэк-офис")
+    Person(callCenterManager, "Сотрудник кол-центра")
+    System(website, "Сайт", "PHP, React.js. Публичные предложения и заявки")
+    System(callCenter, "Система кол-центра", "React.js, Java / Spring Boot, PostgreSQL. Обработка заявок и результатов консультаций")
+    System(smsGateway, "СМС-шлюз", "Передача СМС оператору")
+    System(excel, "Excel", "Ручной расчёт ставок")
+    System(email, "Email", "Согласование и обмен разрешёнными данными")
+    System_Boundary(internetBank, "Интернет-банк — Modify") {
+        Container(reverseProxy, "Reverse Proxy", "NGINX или существующий аналог", "Маршрутизация, балансировка, Health Checks")
+        Container(legacyApp, "Legacy Internet Bank Application", "ASP.NET MVC 4.5 / .NET Framework 4.5", "Аутентификация, платежи, счета; переход в новый раздел без изменения ядра по возможности")
+        Container(depositWeb, "Deposit Web Application", "Java / Spring Boot, React.js / TypeScript", "Депозитный интерфейс, серверная проверка контекста клиента, обращение к Deposit System. Единое веб-приложение")
+        ContainerDb(ibDb, "Internet Bank Database", "MS SQL", "Существующие данные интернет-банка")
+    }
+    System_Boundary(depositSystem, "Deposit System — New") {
+        Container(employeeWeb, "Employee Web Application", "React.js / TypeScript", "Интерфейс сотрудников: ставки, предложения, заявки")
+        Container(depositBackend, "Deposit Backend Application", "Java / Spring Boot / Spring Kafka", "Модульный монолит: Rates, Applications, OTP, Integration, Access Control. REST API, фоновые интеграции, RBAC")
+        ContainerDb(depositDb, "Deposit Database", "PostgreSQL / Flyway", "Ставки, заявки, OTP, Outbox / Inbox, настройки доступа. Логическое разделение данных модулей")
+
+    }
+    ContainerQueue(kafka, "Message Broker", "Apache Kafka", "New / Общая инфраструктура банка. deposit.applications.commands; deposit.applications.events; DLT")
+    System_Boundary(abs, "АБС — Modify") {
+        Container(absDesktop, "ABS Desktop Application", "Delphi", "Работа фронт-офиса и бэк-офисов, обработка заявок, подтверждение условий")
+        Container(absIntegration, "ABS Integration Service", "Java / Spring Boot / Spring Kafka / JDBC", "Kafka Producer / Consumer, Outbox / Inbox, идемпотентность, ограничение общей нагрузки на Oracle")
+        ContainerDb(absDb, "ABS Database", "Oracle / PL/SQL", "Банковские данные и бизнес-логика, открытие депозитов, финансовые операции, документы, Outbox / Inbox")
+    }
+}
+
+Rel(newCustomer, website, "Просматривает предложения, подаёт заявку (UC01, UC02)", "HTTPS")
+Rel(customer, website, "Просматривает предложения, подаёт заявку (UC01, UC02)", "HTTPS")
+Rel(customer, reverseProxy, "Работает с интернет-банком (UC01, UC04)", "HTTPS")
+Rel(reverseProxy, legacyApp, "Маршрутизирует существующие запросы", "HTTPS")
+Rel(reverseProxy, depositWeb, "Маршрутизирует запросы /deposits/*", "HTTPS")
+Rel(website, depositBackend, "Запрашивает продукты и ставки, передаёт заявки (UC01, UC02)", "REST / HTTPS")
+Rel(depositWeb, depositBackend, "Запрашивает ставки, передаёт заявки, инициирует и проверяет OTP (UC01, UC04)", "REST / HTTPS")
+Rel(depositWeb, legacyApp, "Проверяет доверенный контекст клиента; получает подтверждённый телефон и сведения о счетах при наличии интерфейса", "Серверная интеграция — уточнить")
+Rel(legacyApp, ibDb, "Читает и сохраняет существующие данные", "Существующий доступ к MS SQL")
+Rel(legacyApp, absDb, "Платежи и текущие счета — существующая интеграция вне нового депозитного потока", "Существующий прямой доступ к БД")
+
+
+Rel(callCenterManager, callCenter, "Обрабатывает заявки, фиксирует результаты консультации (UC03)", "Существующий интерфейс")
+Rel(frontOffice, absDesktop, "Идентифицирует клиента, открывает депозит, загружает документы (UC08)", "Desktop UI")
+Rel(frontOffice, employeeWeb, "Просматривает разрешённые заявки, ставки и предложения (UC08)", "HTTPS")
+Rel(creditManager, absDesktop, "Получает данные, анализирует кредитные риски (UC05, UC06)", "Desktop UI")
+Rel(creditManager, excel, "Рассчитывает ежедневные ставки (UC05)")
+Rel(creditManager, employeeWeb, "Вносит и обновляет ежедневные ставки (UC05)", "HTTPS")
+Rel(creditManager, email, "Получает запросы, передаёт разрешённые результаты анализа (UC06)")
+Rel(depositManager, excel, "Рассчитывает специальные ставки (UC06)")
+Rel(depositManager, email, "Запрашивает данные, получает разрешённые результаты анализа (UC06)")
+Rel(depositManager, employeeWeb, "Просматривает ставки, сохраняет персональные предложения (UC05, UC06)", "HTTPS")
+Rel(depositManager, absDesktop, "Обрабатывает заявки и подтверждает условия (UC07)", "Desktop UI")
+Rel(employeeWeb, depositBackend, "Получает и изменяет разрешённые данные ставок и заявок", "REST / HTTPS")
+Rel(absDesktop, absDb, "Вызывает банковскую бизнес-логику и работает с данными", "Существующий доступ к Oracle / PL/SQL")
+Rel(depositBackend, depositDb, "Хранит данные, выполняет транзакции, читает и обновляет Outbox / Inbox", "JDBC / TLS")
+
+Rel(depositBackend, callCenter, "Передаёт заявки с сайта из Outbox, повторяет доставку (UC02, UC03)", "REST / HTTPS")
+Rel(callCenter, depositBackend, "Передаёт результаты консультаций и предложенные условия (UC03, UC08)", "REST / HTTPS")
+Rel(depositBackend, kafka, "Публикует команды регистрации; читает события обработки (UC04, UC07)", "Kafka / TLS")
+Rel(absIntegration, kafka, "Читает команды; публикует события обработки; DLT при ошибках", "Kafka / TLS")
+Rel(absIntegration, absDb, "Регистрирует заявки идемпотентно; читает исходящие результаты; ограничивает нагрузку", "JDBC / PL/SQL")
+
+Rel(depositBackend, smsGateway, "Инициирует отправку OTP (UC04)", "Существующий API — уточнить")
+Rel(absDb, smsGateway, "Инициирует СМС о подтверждении ставки и открытии депозита (UC07, UC08)", "Логическая связь; существующий путь — уточнить")
+Rel(smsGateway, telecom, "Передаёт СМС для доставки (UC04, UC07, UC08)", "Существующий интерфейс")
+Rel(telecom, customer, "Доставляет OTP и уведомления (UC04, UC07)", "SMS")
+Rel(telecom, newCustomer, "Доставляет уведомление об открытии (UC08)", "SMS")
+
+Rel(callCenterManager, newCustomer, "Консультирует, направляет на идентификацию (UC03)", "Телефон")
+Rel(callCenterManager, customer, "Консультирует по заявке с сайта (UC03)", "Телефон")
+Rel(newCustomer, frontOffice, "Проходит идентификацию, согласует условия, подписывает документы (UC08)", "В отделении")
+
+SHOW_LEGEND()
+
+@enduml
