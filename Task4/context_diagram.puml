@@ -1,0 +1,33 @@
+@startuml
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Context.puml
+
+title Банк «Стандарт» — C4 Context | Передача депозитных ставок в кол-центры (MVP)
+
+LAYOUT_LANDSCAPE()
+
+Person(customer, "Клиент", "Уточняет условия депозитных продуктов по телефону")
+Person(rateManager, "Сотрудник кредитного бэк-офиса", "Рассчитывает и обновляет стандартные депозитные ставки")
+Person(callCenterOperator, "Сотрудник собственного кол-центра", "Консультирует клиентов по депозитным продуктам")
+Person_Ext(partnerCallCenterOperator, "Сотрудник партнёрского кол-центра", "Консультирует клиентов по депозитным продуктам")
+
+System(depositSystem, "Deposit System", "Источник достоверных данных о стандартных депозитных ставках и условиях продуктов")
+
+System(callCenterSystem, "Система собственного кол-центра", "Используется операторами банка для консультирования клиентов")
+System_Ext(partnerCallCenterSystem, "Система партнёрского кол-центра", "Внешняя система партнёра для консультирования клиентов")
+System_Ext(mailSystem, "Корпоративная почтовая система", "Передача ежедневных писем с CSV-файлами")
+System_Ext(excel, "Excel", "Используется в текущем процессе ручного расчёта ставок")
+
+Rel(customer, callCenterOperator, "Звонит и получает консультацию по депозитам")
+Rel(customer, partnerCallCenterOperator, "Звонит и получает консультацию по депозитам")
+
+Rel(callCenterOperator, callCenterSystem, "Просматривает ставки и условия продуктов")
+Rel(partnerCallCenterOperator, partnerCallCenterSystem, "Просматривает ставки и условия продуктов")
+
+Rel(rateManager, excel, "Рассчитывает стандартные депозитные ставки")
+Rel(rateManager, depositSystem, "Обновляет стандартные депозитные ставки и условия продуктов")
+
+Rel(callCenterSystem, depositSystem, "Запрашивает актуальные стандартные ставки и условия продуктов", "REST / HTTPS")
+Rel(depositSystem, mailSystem, "Ежедневно отправляет CSV-файл с актуальными стандартными ставками и условиями продуктов", "Email")
+Rel(mailSystem, partnerCallCenterSystem, "Доставляет письмо с CSV-файлом", "Email")
+
+@enduml

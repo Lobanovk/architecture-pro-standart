@@ -1,0 +1,91 @@
+@startuml
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Component.puml
+
+title Банк «Стандарт» — C4 Component | Credit Conveyor Application
+
+LAYOUT_LANDSCAPE()
+
+Person(creditManager, "Сотрудник кредитного бэк-офиса", "Рассматривает кредитные заявки")
+Container(creditApi, "Credit API Application", "Java / Spring Boot", "Обслуживание цифровых каналов и подтверждение операций")
+ContainerDb(creditDb, "Credit Conveyor Database", "Oracle", "Кредитные продукты, заявки, предложения, результаты скоринга, состояния процессов, Outbox / Inbox")
+System(scoring, "Система кредитного скоринга", "Python / Flask / PostgreSQL")
+System(abs, "АБС", "Delphi / Oracle / PL/SQL. Регистрация заявок, идентификация клиентов и выдача средств")
+ContainerQueue_Ext(kafka, "Message Broker", "Apache Kafka", "Асинхронный обмен кредитными командами и событиями")
+System(smsGateway, "СМС-шлюз", "Доставка уведомлений клиентам")
+
+
+Container_Boundary(conveyorApp, "Credit Conveyor Application") {
+    Component(creditApiController, "Credit API Controller", "Java / REST", "Предоставляет внутренний API кредитного конвейера")
+    Component(employeeInterface, "Credit Employee Interface", "Existing UI", "Предоставляет сотрудникам возможность рассматривать заявки")
+    Component(productsService, "Credit Products Service", "Java", "Управляет актуальными условиями кредитования")
+    Component(applicationsService, "Credit Applications Service", "Java", "Управляет кредитными заявками и их жизненным циклом")
+    Component(workflow, "Credit Workflow", "Camunda BPM", "Управляет этапами кредитного процесса")
+    Component(decisionService, "Credit Decision Service", "Java / Business Rules", "Формирует предварительное решение и проверяет кредитные условия")
+    Component(preScoringScheduler, "Pre-scoring Scheduler", "Java / Scheduler", "Запускает предварительный скоринг вне рабочих часов")
+    Component(preApprovedService, "Pre-approved Offers Service", "Java", "Формирует, сохраняет и актуализирует предодобренные предложения")
+    Component(rescoringService, "Rescoring Service", "Java", "Проверяет изменение данных клиента и организует упрощённый перескоринг")
+    Component(scoringAdapter, "Scoring Adapter", "REST Client", "Взаимодействует с системой кредитного скоринга")
+    Component(absIntegration, "ABS Integration Component", "Java / Spring Kafka", "Передаёт команды в АБС и получает результаты обработки")
+    Component(batchIntegration, "Batch Integration Component", "Existing Integration", "Обеспечивает существующий суточный обмен")
+    Component(notificationService, "Notification Component", "Java", "Инициирует СМС при изменении бизнес-статусов заявок")
+    Component(repositories, "Credit Repositories", "JDBC", "Хранит продукты, заявки, предложения и результаты скоринга")
+    Component(outboxProcessor, "Outbox Processor", "Java", "Выполняет надёжную фоновую публикацию команд и уведомлений")
+}
+
+
+Rel(creditApi, creditApiController, "Получает продукты и предложения, передаёт заявки и подтверждения", "REST / HTTPS")
+Rel(creditManager, employeeInterface, "Рассматривает заявки и принимает решение")
+Rel(employeeInterface, workflow, "Выполняет этапы обработки и фиксирует решение")
+
+
+Rel(creditApiController, productsService, "Запрашивает кредитные продукты")
+Rel(creditApiController, preApprovedService, "Запрашивает предодобренные предложения")
+Rel(creditApiController, applicationsService, "Создаёт заявки, подтверждает операции и получает статусы")
+Rel(productsService, repositories, "Получает актуальные условия")
+Rel(applicationsService, repositories, "Сохраняет заявки и изменения статусов")
+Rel(applicationsService, workflow, "Запускает и продолжает кредитный процесс")
+
+
+Rel(workflow, decisionService, "Инициирует предварительную оценку и проверки")
+Rel(decisionService, scoringAdapter, "Запрашивает результаты скоринга")
+Rel(decisionService, productsService, "Получает кредитные правила и условия")
+Rel(scoringAdapter, scoring, "Выполняет скоринг, предварительный скоринг и перескоринг", "REST / HTTPS")
+Rel(decisionService, repositories, "Сохраняет предварительные решения")
+
+
+Rel(preScoringScheduler, preApprovedService, "Запускает формирование предложений вне рабочих часов")
+Rel(preApprovedService, scoringAdapter, "Инициирует предварительный скоринг")
+Rel(preApprovedService, productsService, "Получает актуальные кредитные условия")
+Rel(preApprovedService, repositories, "Сохраняет предложения и версии исходных данных")
+
+
+Rel(workflow, rescoringService, "Проверяет необходимость перескоринга")
+Rel(rescoringService, repositories, "Получает предыдущие результаты и версии данных")
+Rel(rescoringService, scoringAdapter, "Инициирует упрощённый перескоринг")
+Rel(rescoringService, preApprovedService, "Актуализирует предложение при изменении условий")
+
+
+Rel(workflow, absIntegration, "Формирует команды регистрации заявок и выдачи средств")
+Rel(absIntegration, repositories, "Сохраняет входящие сообщения и исходящие команды")
+Rel(outboxProcessor, repositories, "Получает незавершённые задачи из Outbox")
+Rel(outboxProcessor, absIntegration, "Инициирует публикацию команд")
+Rel(absIntegration, kafka, "Публикует команды и читает результаты", "Kafka / TLS")
+Rel(abs, kafka, "Читает команды и публикует события обработки", "Kafka / TLS")
+Rel(absIntegration, workflow, "Продолжает процесс после регистрации, идентификации или выдачи средств")
+
+
+Rel(batchIntegration, abs, "Обменивается данными традиционного кредитного процесса", "Один раз в сутки")
+Rel(batchIntegration, applicationsService, "Передаёт заявки и результаты без дублирования процессов")
+Rel(batchIntegration, repositories, "Получает данные для пакетного обмена")
+
+
+Rel(workflow, notificationService, "Инициирует уведомления при изменении бизнес-статуса")
+Rel(notificationService, repositories, "Сохраняет задания на отправку уведомлений")
+Rel(outboxProcessor, notificationService, "Инициирует отправку сохранённых уведомлений")
+Rel(notificationService, smsGateway, "Отправляет СМС-уведомления", "Существующий API")
+
+
+Rel(repositories, creditDb, "Читает и сохраняет кредитные данные, Outbox и Inbox", "JDBC")
+Rel(workflow, creditDb, "Хранит состояние кредитных процессов", "Camunda Persistence")
+
+@enduml

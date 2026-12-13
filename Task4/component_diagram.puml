@@ -1,0 +1,53 @@
+@startuml
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Component.puml
+
+title Банк «Стандарт» — C4 Component | Deposit Backend Application | Передача ставок в кол-центры
+
+LAYOUT_LANDSCAPE()
+
+Person(rateManager, "Сотрудник кредитного бэк-офиса", "Обновляет стандартные депозитные ставки")
+Person(callCenterOperator, "Сотрудник собственного кол-центра", "Консультирует клиентов")
+
+Container(employeeWeb, "Employee Web Application", "React.js / TypeScript", "Интерфейс сотрудников банка")
+Container(callCenterSystem, "Система собственного кол-центра", "React.js, Java / Spring Boot, PostgreSQL", "Получает и отображает актуальные ставки")
+System_Ext(mailSystem, "Корпоративная почтовая система", "Передача ежедневных писем с CSV-файлами")
+System_Ext(partnerCallCenterSystem, "Система партнёрского кол-центра", "Получает CSV-файлы по email и использует их для консультирования")
+ContainerDb(depositDb, "Deposit Database", "PostgreSQL", "Хранение ставок, условий продуктов и истории экспортов")
+
+Container_Boundary(depositBackendBoundary, "Deposit Backend Application") {
+
+    Component(ratesController, "Rates Controller", "Spring MVC REST Controller", "Предоставляет API стандартных ставок и условий продуктов для собственного кол-центра")
+    Component(accessControl, "Access Control", "Spring Security / Application Logic", "Проверяет права доступа вызывающих систем")
+    Component(ratesService, "Rates Service", "Spring Service", "Предоставляет актуальные ставки и условия продуктов")
+    Component(ratesRepository, "Rates Repository", "Repository", "Читает и сохраняет ставки и условия продуктов")
+
+    Component(exportScheduler, "Rates Export Scheduler", "Spring Scheduling", "Ежедневно запускает процесс экспорта ставок")
+    Component(exportService, "Rates Export Service", "Spring Service", "Управляет формированием и отправкой ежедневной выгрузки")
+    Component(csvGenerator, "CSV Generator", "Application Component", "Формирует CSV-файл со стандартными ставками и условиями продуктов")
+    Component(emailAdapter, "Email Adapter", "Spring Mail / SMTP Adapter", "Отправляет email с CSV-вложением партнёрскому кол-центру")
+    Component(exportHistoryRepository, "Export History Repository", "Repository", "Хранит историю, статусы и версии отправленных выгрузок")
+}
+
+Rel(rateManager, employeeWeb, "Обновляет стандартные ставки")
+Rel(callCenterOperator, callCenterSystem, "Просматривает ставки и условия продуктов")
+
+Rel(employeeWeb, ratesController, "Передаёт изменения ставок", "REST / HTTPS")
+Rel(callCenterSystem, ratesController, "Запрашивает актуальные стандартные ставки и условия продуктов", "REST / HTTPS")
+
+Rel(ratesController, accessControl, "Проверяет права доступа")
+Rel(ratesController, ratesService, "Запрашивает или обновляет ставки")
+
+Rel(ratesService, ratesRepository, "Читает и сохраняет ставки")
+Rel(ratesRepository, depositDb, "Работает со ставками и условиями продуктов", "JDBC")
+
+Rel(exportScheduler, exportService, "Запускает ежедневный экспорт")
+Rel(exportService, ratesService, "Получает актуальные ставки и условия продуктов")
+Rel(exportService, csvGenerator, "Формирует CSV")
+Rel(exportService, emailAdapter, "Передаёт файл для отправки")
+Rel(exportService, exportHistoryRepository, "Сохраняет статус и версию выгрузки")
+
+Rel(exportHistoryRepository, depositDb, "Работает с историей отправок", "JDBC")
+Rel(emailAdapter, mailSystem, "Отправляет письмо с CSV-вложением", "SMTP / Email")
+Rel(mailSystem, partnerCallCenterSystem, "Доставляет письмо с CSV-файлом", "Email")
+
+@enduml

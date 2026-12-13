@@ -1,0 +1,369 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="UviV5aJMrgeD1XJyZ8pJ">
+    <mxGraphModel dx="2449" dy="902" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="42inFySQTvQSO-5BdT3t-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;dashed=1;dashPattern=12 12;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+          <mxGeometry height="740" width="1450" x="-50" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-5" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="Контур Банка &quot;Стандарт&quot;" vertex="1">
+          <mxGeometry height="30" width="230" x="160" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-30" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="42inFySQTvQSO-5BdT3t-18">
+          <mxGeometry relative="1" x="-0.1552" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="120" />
+              <mxPoint x="340" y="120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-31" connectable="0" parent="42inFySQTvQSO-5BdT3t-30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=13;" value="Проведение платежей,&lt;div&gt;открытие текущий счетов&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.369" y="-3" as="geometry">
+            <mxPoint x="-112" y="3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-32" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;startArrow=classicThin;startFill=1;" target="42inFySQTvQSO-5BdT3t-8">
+          <mxGeometry relative="1" x="-0.1176" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="180" />
+              <mxPoint x="500" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-33" connectable="0" parent="42inFySQTvQSO-5BdT3t-32" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=13;" value="Заявки, согласия,&amp;nbsp;&lt;div&gt;документы/ставки,&lt;/div&gt;&lt;div&gt;статус рассмотрения&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-35" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=classic;endFill=1;endSize=7;startArrow=classic;startFill=1;" target="42inFySQTvQSO-5BdT3t-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-36" connectable="0" parent="42inFySQTvQSO-5BdT3t-35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=13;" value="Запрос условий для депозита" vertex="1">
+          <mxGeometry relative="1" x="-0.016" y="1" as="geometry">
+            <mxPoint x="-1" y="27" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-37" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;startArrow=classicThin;startFill=1;" target="42inFySQTvQSO-5BdT3t-12">
+          <mxGeometry relative="1" x="0.0095" as="geometry">
+            <mxPoint x="770" y="80" as="sourcePoint" />
+            <mxPoint x="1550" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-38" connectable="0" parent="42inFySQTvQSO-5BdT3t-37" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=13;" value="Звонки, консультации" vertex="1">
+          <mxGeometry relative="1" x="-0.4324" y="-2" as="geometry">
+            <mxPoint x="12" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#FFE599;" value="Клиент" vertex="1">
+          <mxGeometry height="60" width="120" x="650" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-46" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="42inFySQTvQSO-5BdT3t-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-47" connectable="0" parent="42inFySQTvQSO-5BdT3t-46" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Создание депозита,&lt;div&gt;кредитной заявки,&lt;/div&gt;&lt;div&gt;загрузка подписанных документов&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2571" y="1" as="geometry">
+            <mxPoint x="89" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-60" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;startArrow=classic;startFill=1;">
+          <mxGeometry relative="1" x="0.3143" as="geometry">
+            <Array as="points">
+              <mxPoint x="419" y="260" />
+              <mxPoint x="419" y="510" />
+              <mxPoint x="349" y="510" />
+            </Array>
+            <mxPoint x="439" y="260" as="sourcePoint" />
+            <mxPoint x="349" y="555" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-61" connectable="0" parent="42inFySQTvQSO-5BdT3t-60" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Запрос ставки,&lt;div&gt;Получение предложения&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.413" y="1" as="geometry">
+            <mxPoint x="-7" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#FFE599;" value="Сотрудник фронт-офиса" vertex="1">
+          <mxGeometry height="60" width="120" x="440" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-62" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="42inFySQTvQSO-5BdT3t-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-63" connectable="0" parent="42inFySQTvQSO-5BdT3t-62" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Просмотр заявок,&amp;nbsp;&lt;div&gt;указание ставки&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.22" as="geometry">
+            <mxPoint x="6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-65" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="42inFySQTvQSO-5BdT3t-10">
+          <mxGeometry relative="1" x="0.5382" as="geometry">
+            <Array as="points">
+              <mxPoint y="450" />
+              <mxPoint y="750" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-66" connectable="0" parent="42inFySQTvQSO-5BdT3t-65" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Запрос оценки&amp;nbsp;&lt;div&gt;кредитного риска&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1224" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-73" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" target="42inFySQTvQSO-5BdT3t-23">
+          <mxGeometry relative="1" x="-0.3106" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-74" connectable="0" parent="42inFySQTvQSO-5BdT3t-73" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Просмотр стандартной ставки&lt;div&gt;расчет специальной ставки&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0979" y="2" as="geometry">
+            <mxPoint x="-17" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#FFE599;" value="Депозитный бэк-офис" vertex="1">
+          <mxGeometry height="60" width="150" x="95" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-67" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;exitX=0.75;exitY=0;exitDx=0;exitDy=0;" target="42inFySQTvQSO-5BdT3t-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-68" connectable="0" parent="42inFySQTvQSO-5BdT3t-67" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Ставки,&amp;nbsp;&lt;div&gt;данные о риске&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.1422" y="1" as="geometry">
+            <mxPoint x="1" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-71" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=1;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;exitX=0.25;exitY=0;exitDx=0;exitDy=0;" target="42inFySQTvQSO-5BdT3t-23">
+          <mxGeometry relative="1" x="-0.2903" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-72" connectable="0" parent="42inFySQTvQSO-5BdT3t-71" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Расчет ставок" vertex="1">
+          <mxGeometry relative="1" x="0.1677" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-75" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="42inFySQTvQSO-5BdT3t-19">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="470" y="735" />
+              <mxPoint x="470" y="480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-76" connectable="0" parent="42inFySQTvQSO-5BdT3t-75" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Анализ кредитного&amp;nbsp;&lt;div&gt;риска клиента&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.1725" y="-1" as="geometry">
+            <mxPoint x="9" y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-81" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="42inFySQTvQSO-5BdT3t-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-82" connectable="0" parent="42inFySQTvQSO-5BdT3t-81" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Рассмотрение заявки&lt;div&gt;Рейтинг&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0218" y="2" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#FFE599;" value="Кредитный бэк-офис" vertex="1">
+          <mxGeometry height="60" width="180" x="95" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-48" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=12;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="42inFySQTvQSO-5BdT3t-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-49" connectable="0" parent="42inFySQTvQSO-5BdT3t-48" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Регистрация обращений" vertex="1">
+          <mxGeometry relative="1" x="-0.32" y="1" as="geometry">
+            <mxPoint x="29" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#FFE599;" value="Сотрудник кол-центра" vertex="1">
+          <mxGeometry height="60" width="120" x="800" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-51" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="42inFySQTvQSO-5BdT3t-50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-52" connectable="0" parent="42inFySQTvQSO-5BdT3t-51" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=13;" value="Работа по скриптам" vertex="1">
+          <mxGeometry relative="1" x="-0.2" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#FFE599;" value="Сотрудник партнерского кол-центра" vertex="1">
+          <mxGeometry height="60" width="120" x="1490" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#FFE599;" value="Бизнес-представитель банка" vertex="1">
+          <mxGeometry height="60" width="120" x="1190" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-15" edge="1" parent="1" style="endArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;" target="42inFySQTvQSO-5BdT3t-12" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1310" y="380" as="sourcePoint" />
+            <mxPoint x="1360" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-16" connectable="0" parent="42inFySQTvQSO-5BdT3t-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Передача скриптов звонков" vertex="1">
+          <mxGeometry relative="1" x="0.3158" y="-2" as="geometry">
+            <mxPoint x="-44" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#66B2FF;" value="Сайт" vertex="1">
+          <mxGeometry height="60" width="120" x="100" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-44" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-18" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="42inFySQTvQSO-5BdT3t-19">
+          <mxGeometry relative="1" x="0.1051" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="360" />
+              <mxPoint x="515" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-45" connectable="0" parent="42inFySQTvQSO-5BdT3t-44" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Платежи, открытие счетов" vertex="1">
+          <mxGeometry relative="1" x="-0.0305" y="1" as="geometry">
+            <mxPoint x="-114" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#66B2FF;" value="Интернет банк" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-58" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-19" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="42inFySQTvQSO-5BdT3t-53">
+          <mxGeometry relative="1" x="-0.0418" as="geometry">
+            <Array as="points">
+              <mxPoint x="840" y="460" />
+              <mxPoint x="840" y="615" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-59" connectable="0" parent="42inFySQTvQSO-5BdT3t-58" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Отправка уведомлений&amp;nbsp;&lt;div&gt;после указания ставки&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0066" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-79" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-19" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="42inFySQTvQSO-5BdT3t-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-80" connectable="0" parent="42inFySQTvQSO-5BdT3t-79" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Кредитные заявки" vertex="1">
+          <mxGeometry relative="1" x="0.0833" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-83" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-19" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="42inFySQTvQSO-5BdT3t-21">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="503.7" />
+              <mxPoint x="800" y="765" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-84" connectable="0" parent="42inFySQTvQSO-5BdT3t-83" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Данные клиентов&amp;nbsp;&lt;div&gt;и кредитных платежей&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0153" y="-2" as="geometry">
+            <mxPoint x="12" y="-42" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#66B2FF;" value="АБС" vertex="1">
+          <mxGeometry height="120" width="230" x="530" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-77" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="42inFySQTvQSO-5BdT3t-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-78" connectable="0" parent="42inFySQTvQSO-5BdT3t-77" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Одобренные заявки,&amp;nbsp;&lt;div&gt;финальный статус&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.05" y="1" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-85" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="42inFySQTvQSO-5BdT3t-21" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-86" connectable="0" parent="42inFySQTvQSO-5BdT3t-85" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Запрос/ответ&amp;nbsp;&lt;div&gt;расчет&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(90, 98, 110), rgb(148, 155, 165));&quot;&gt;рейтинга&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.08" y="-3" as="geometry">
+            <mxPoint x="-3" y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-87" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="42inFySQTvQSO-5BdT3t-21">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="760" y="820.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-88" connectable="0" parent="42inFySQTvQSO-5BdT3t-87" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Номера платежей к договорам" vertex="1">
+          <mxGeometry relative="1" x="-0.1533" as="geometry">
+            <mxPoint x="16" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#66B2FF;" value="Кредитный конвейер" vertex="1">
+          <mxGeometry height="70" width="230" x="530" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-89" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-21" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="42inFySQTvQSO-5BdT3t-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-90" connectable="0" parent="42inFySQTvQSO-5BdT3t-89" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Запрос/ответ&lt;div&gt;кредитная история&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.071" y="-1" as="geometry">
+            <mxPoint x="-5" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#66B2FF;" value="Система кредитного скоринта" vertex="1">
+          <mxGeometry height="80" width="240" x="1050" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#66FF66;" value="Excel" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-69" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-24" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=1;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;startArrow=classic;startFill=1;" target="42inFySQTvQSO-5BdT3t-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-70" connectable="0" parent="42inFySQTvQSO-5BdT3t-69" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Получение ставок и&amp;nbsp;&lt;div&gt;данных о риске&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.3493" y="-2" as="geometry">
+            <mxPoint x="36" y="9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#66FF66;" value="Email" vertex="1">
+          <mxGeometry height="60" width="120" x="290" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-27" edge="1" parent="1" style="endArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;entryX=0.442;entryY=-0.017;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="42inFySQTvQSO-5BdT3t-17" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.1991" as="geometry">
+            <mxPoint x="650" y="70" as="sourcePoint" />
+            <mxPoint x="300" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-28" connectable="0" parent="42inFySQTvQSO-5BdT3t-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=13;" value="Просмотр маркетинговой информации" vertex="1">
+          <mxGeometry relative="1" x="-0.3702" y="-1" as="geometry">
+            <mxPoint x="42" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-40" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-39" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" x="0.0784" as="geometry">
+            <Array as="points">
+              <mxPoint x="1600" y="620" />
+              <mxPoint x="1700" y="620" />
+              <mxPoint x="1700" y="60" />
+            </Array>
+            <mxPoint x="1610" y="510" as="sourcePoint" />
+            <mxPoint x="770" y="60" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-41" connectable="0" parent="42inFySQTvQSO-5BdT3t-40" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=13;" value="Доставка СМС с предложением" vertex="1">
+          <mxGeometry relative="1" x="0.3567" y="-1" as="geometry">
+            <mxPoint x="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#E6E6E6;" value="Телеком-оператор" vertex="1">
+          <mxGeometry height="60" width="120" x="1480" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#E6E6E6;" value="Бюро кредитных историй" vertex="1">
+          <mxGeometry height="60" width="190" x="1445" y="755" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-56" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-43" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="42inFySQTvQSO-5BdT3t-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-57" connectable="0" parent="42inFySQTvQSO-5BdT3t-56" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Передача&amp;nbsp;&lt;div&gt;обращений&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0375" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#66B2FF;" value="Система кол-центра" vertex="1">
+          <mxGeometry height="60" width="180" x="870" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#E6E6E6;" value="Система партнерского кол-центра" vertex="1">
+          <mxGeometry height="60" width="165" x="1467.5" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-54" edge="1" parent="1" source="42inFySQTvQSO-5BdT3t-53" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="42inFySQTvQSO-5BdT3t-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-55" connectable="0" parent="42inFySQTvQSO-5BdT3t-54" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Передача СМС" vertex="1">
+          <mxGeometry relative="1" x="0.0903" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42inFySQTvQSO-5BdT3t-53" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#66B2FF;" value="Смс-шлюз" vertex="1">
+          <mxGeometry height="60" width="180" x="990" y="585" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
